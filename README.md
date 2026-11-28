@@ -1,7 +1,6 @@
 ### Hi, I'm Mike 👋
 
-<!-- One line: what you do and what you're interested in / looking for. -->
-I build ... and I'm interested in ...
+Front-end engineering leader. I've been building browser-based audio, live-video and AI video tools since 2010, most recently as Director of Engineering (Front-End) at Socialive.
 
 **📂 [See my portfolio →](https://github.com/orthatg/portfolio)**: screenshots and write-ups of past projects.
 
