@@ -10,4 +10,4 @@ Front-end engineering leader. I've been building browser-based audio, live-video
 - **[Project name](https://github.com/orthatg/portfolio/tree/main/projects/PROJECT)**: one-line summary
 
 #### Contact
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+[LinkedIn](https://www.linkedin.com/in/mike-orth-eng)
