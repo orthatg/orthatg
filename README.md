@@ -6,8 +6,8 @@ Front-end engineering leader. I've been building browser-based audio, live-video
 
 #### Featured
 - **[Socialive Studio](https://github.com/orthatg/portfolio/tree/main/projects/socialive/studio)**: browser-based broadcast production. I led and built the UI, wrote its 30 fps Canvas compositor, and am a co-inventor on its patent application.
-- **[Socialive Editor](https://github.com/orthatg/portfolio/tree/main/projects/socialive/editor)**: edit video by editing its transcript, with AI enhancements. I oversaw its architecture and roadmap.
-- **[Cat Dash](https://github.com/orthatg/portfolio/tree/main/projects/cat-dash)**: a personal project, built with Claude Code. A live dashboard for a smart litter box, RFID feeders and a Roomba, with forecasts and per-cat insights.
+- **[Socialive Editor](https://github.com/orthatg/portfolio/tree/main/projects/socialive/editor)**: edit video by editing its transcript, with AI enhancements. I directed its architecture and roadmap.
+- **[Cat Dash](https://github.com/orthatg/portfolio/tree/main/projects/cat-dash)**: a 2026 project, built with AI. A live dashboard for a smart litter box, RFID feeders and a Roomba, with forecasts and per-cat insights.
 
 #### Contact
 [LinkedIn](https://www.linkedin.com/in/mike-orth-eng)
